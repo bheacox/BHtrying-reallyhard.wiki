@@ -3,9 +3,7 @@ Welcome to the BHtrying-reallyhard wiki!
 May 14, 2015										
 <div style="width: 640px; height: 480px; margin: 10px; position: relative;"><iframe allowfullscreen frameborder="0" style="width:640px; height:480px" src="https://www.lucidchart.com/documents/embeddedchart/845d947a-1576-4d4e-97e9-676aac705621" id="Wvx8J9~XxnsW"></iframe></div>
 
-# AMENDMENT #1 TO
-MASTER SERVICE ORDER AGREEMENT
-DATED APRIL 16, 2015
+# AMENDMENT #1 TO MASTER SERVICE ORDER AGREEMENT DATED APRIL 16, 2015
 
 This Amendment No. #1 (this “Amendment”) by and between CFN Services (“CFN”) and IMC-Chicago, LCC (“Customer”) herby amends the Master Service Order Agreement as may have been previously amended (“Agreement”). 
 
